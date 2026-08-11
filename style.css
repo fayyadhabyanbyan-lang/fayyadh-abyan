@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    width: 80%;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: #0077aa;
+    border-bottom: 2px solid #0077aa;
+    padding-bottom: 5px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+ul {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 5px;
+}
+
+li {
+    margin: 8px;
+}
+
+h3 {
+    color: #555;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 25px 0;
+}
+
+.kotak-foto {
+    width: 300px;              
+    height: 300px;             
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;          
+    margin: 30px auto;         /* DIUBAH: Membuat kotak berada di tengah halaman */
+    border-radius: 50%;        /* OPSIONAL: Hapus baris ini jika ingin tetap kotak */
+}
+
+/* Mengatur gambar di dalam kotak */
+.kotak-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         
+}
